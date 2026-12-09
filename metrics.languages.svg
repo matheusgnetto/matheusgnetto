@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="329.4638659482829" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="329.4638659482829" y="0" width="124.17822662215342" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="453.64209257043626" y="0" width="2.3469543352421107" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="455.9890469056784" y="0" width="2.09336008611479" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="458.08240699179316" y="0" width="0.9800635282878145" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="459.062470520081" y="0" width="0.3940426479772021" height="8" fill="#fcb32c"/>
-                    <rect mask="url(#languages-bar)" x="459.4565131680582" y="0" width="0.36314519285325464" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="459.81965836091143" y="0" width="0.1803416390884938" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="328.6259579154129" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="328.6259579154129" y="0" width="123.8624107031762" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="452.4883686185891" y="0" width="2.340985450355089" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="454.8293540689442" y="0" width="2.0933723144454044" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="456.9227263833896" y="0" width="1.3269535356532651" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="458.2496799190429" y="0" width="0.9950579559328615" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="459.2447378749758" y="0" width="0.3930405001420119" height="8" fill="#fcb32c"/>
+                    <rect mask="url(#languages-bar)" x="459.6377783751178" y="0" width="0.3622216248822601" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -40,7 +40,7 @@
                                 Jupyter Notebook
                             </div>
                             <small>
-                                <div>71.62%</div>
+                                <div>71.44%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -57,23 +57,23 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#663399" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                CSS
+                                TypeScript
                             </div>
                             <small>
-                                <div>0.21%</div>
+                                <div>0.29%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#012456" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#fcb32c" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                PowerShell
+                                MDX
                             </div>
                             <small>
-                                <div>0.08%</div>
+                                <div>0.09%</div>
                             </small>
                         </div>
                     </section>
@@ -86,7 +86,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>27%</div>
+                                <div>26.93%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -103,23 +103,23 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#fcb32c" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#663399" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                MDX
+                                CSS
                             </div>
                             <small>
-                                <div>0.09%</div>
+                                <div>0.22%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#012456" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                TypeScript
+                                PowerShell
                             </div>
                             <small>
-                                <div>0.04%</div>
+                                <div>0.08%</div>
                             </small>
                         </div>
                     </section>
